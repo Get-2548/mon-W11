@@ -1,0 +1,13 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  // ตรงนี้ห้ามมีบรรทัด url เด็ดขาด ลบทิ้งไปเลยครับ
+}
+
+model Tag {
+  id       Int    @id @default(autoincrement()) 
+  tag_name String 
+}
